@@ -1,0 +1,280 @@
+[
+ {
+  "id": 1,
+  "name": "Vintage Street Fixie",
+  "type": "bike",
+  "price": 590,
+  "condition": "Good",
+  "category": "Vintage steel",
+  "tag": "Staff pick",
+  "description": "A well-loved street fixie with period details and a relaxed, classic stance. Ready to ride as it is or to restore further.",
+  "specs": {
+   "Frame": "Steel",
+   "Frame size": "54 cm",
+   "Drivetrain": "Fixed gear",
+   "Wheels": "700c alloy",
+   "Condition": "Good"
+  },
+  "image": "https://i.pinimg.com/1200x/32/45/d8/3245d8efa37354578630c64f91db9518.jpg"
+ },
+ {
+  "id": 2,
+  "name": "Colnago Steel Fixie",
+  "type": "bike",
+  "price": 1250,
+  "condition": "Good",
+  "category": "Vintage steel",
+  "tag": "Rare find",
+  "description": "A vintage Colnago race frame converted to fixed gear. Steel feel, Italian pedigree and a build that turns heads at every light.",
+  "specs": {
+   "Frame": "Colnago steel",
+   "Frame size": "56 cm",
+   "Drivetrain": "Fixed gear",
+   "Wheels": "700c",
+   "Condition": "Good"
+  },
+  "image": "https://i.pinimg.com/1200x/58/df/75/58df75e13013ad5cf6e31c3d1d87d40a.jpg"
+ },
+ {
+  "id": 3,
+  "name": "Messenger Fixed Gear",
+  "type": "bike",
+  "price": 480,
+  "condition": "Used",
+  "category": "Street fixies",
+  "tag": "Daily rider",
+  "description": "Built for fast, no-nonsense city riding the way couriers do it. Simple, tough and easy to keep running.",
+  "specs": {
+   "Frame": "Steel",
+   "Frame size": "M / 54 cm",
+   "Drivetrain": "Fixed gear",
+   "Wheels": "700c alloy",
+   "Condition": "Used"
+  },
+  "image": "https://i.pinimg.com/1200x/fc/0a/f5/fc0af59cd4ee5a3b2d9172ccc47139ed.jpg"
+ },
+ {
+  "id": 4,
+  "name": "Elves Falath Evo",
+  "type": "bike",
+  "price": 1400,
+  "condition": "Excellent",
+  "category": "Road",
+  "tag": "Custom colour",
+  "description": "A custom-colour race bike from Elves with sharp lines and a responsive frame. A statement build for fast rides.",
+  "specs": {
+   "Frame": "Elves Falath Evo",
+   "Frame size": "M / 54 cm",
+   "Type": "Road",
+   "Wheels": "700c",
+   "Condition": "Excellent"
+  },
+  "image": "https://i.pinimg.com/1200x/d6/b9/93/d6b993c45cc73a2ccce6710997c10529.jpg"
+ },
+ {
+  "id": 5,
+  "name": "Fixiegear Speed Build",
+  "type": "bike",
+  "price": 720,
+  "condition": "Like new",
+  "category": "Street fixies",
+  "tag": "New arrival",
+  "description": "A clean speed-focused fixed gear build with a low, aggressive position and a minimal parts list.",
+  "specs": {
+   "Frame": "Alloy",
+   "Frame size": "M / 54 cm",
+   "Drivetrain": "Fixed gear",
+   "Wheels": "700c deep section",
+   "Condition": "Like new"
+  },
+  "image": "https://i.pinimg.com/1200x/b3/6e/f0/b36ef035f8284d41abb6672bd8e85e34.jpg"
+ },
+ {
+  "id": 6,
+  "name": "Engine11 Vortex",
+  "type": "bike",
+  "price": 680,
+  "condition": "Excellent",
+  "category": "Street fixies",
+  "tag": "Featured",
+  "description": "A clean urban fixed gear build with a lightweight frame, responsive ride and minimal cockpit. Ready for city streets.",
+  "specs": {
+   "Frame": "Engine11 Vortex",
+   "Frame size": "M / 54 cm",
+   "Drivetrain": "Fixed / single speed",
+   "Wheels": "Deep section alloy",
+   "Condition": "Excellent"
+  },
+  "image": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 7,
+  "name": "Cinelli Tipo Pista",
+  "type": "bike",
+  "price": 920,
+  "condition": "Good",
+  "category": "Track",
+  "tag": "Popular",
+  "description": "Classic track-inspired geometry with a sharp, direct feel. A great base for a personal city build.",
+  "specs": {
+   "Frame": "Cinelli steel",
+   "Frame size": "L / 56 cm",
+   "Drivetrain": "Fixed gear",
+   "Wheels": "Alloy 700c",
+   "Condition": "Good"
+  },
+  "image": "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 8,
+  "name": "State Bicycle Core Line",
+  "type": "bike",
+  "price": 540,
+  "condition": "Like new",
+  "category": "Street fixies",
+  "tag": "New arrival",
+  "description": "Simple, reliable and easy to maintain. A versatile fixed gear for everyday commuting.",
+  "specs": {
+   "Frame": "Hi-tensile steel",
+   "Frame size": "S / 52 cm",
+   "Drivetrain": "Fixed / freewheel",
+   "Wheels": "700c alloy",
+   "Condition": "Like new"
+  },
+  "image": "https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 9,
+  "name": "Aventon Mataro Frame",
+  "type": "part",
+  "price": 260,
+  "condition": "Good",
+  "category": "Frames",
+  "tag": "Rare find",
+  "description": "Track frame with clean lines and a durable finish. Check sizing before purchase.",
+  "specs": {
+   "Material": "Aluminium",
+   "Size": "54 cm",
+   "Includes": "Frame and fork",
+   "Condition": "Good"
+  },
+  "image": "https://images.unsplash.com/photo-1721910935272-5abc245f513b?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 10,
+  "name": "H+Son Archetype Wheelset",
+  "type": "part",
+  "price": 190,
+  "condition": "Excellent",
+  "category": "Wheels",
+  "tag": "Popular",
+  "description": "A sturdy wheelset for daily riding and fast city sessions.",
+  "specs": {
+   "Rim": "H+Son Archetype",
+   "Size": "700c",
+   "Hub": "Fixed / flip-flop",
+   "Condition": "Excellent"
+  },
+  "image": "https://images.unsplash.com/photo-1618762098304-38e6b03db348?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 11,
+  "name": "Deep-V Front Wheel",
+  "type": "part",
+  "price": 120,
+  "condition": "Good",
+  "category": "Wheels",
+  "tag": "Good deal",
+  "description": "A deep-section front wheel that adds a sharp look and a stable feel at speed.",
+  "specs": {
+   "Rim": "Deep-V alloy",
+   "Size": "700c",
+   "Hub": "Front, quick release",
+   "Condition": "Good"
+  },
+  "image": "https://images.unsplash.com/photo-1463587480257-3c60227e1e52?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 12,
+  "name": "Thomson Elite Seatpost",
+  "type": "part",
+  "price": 65,
+  "condition": "Good",
+  "category": "Cockpit",
+  "tag": "Good deal",
+  "description": "Reliable aluminium seatpost with a clean finish and secure adjustment.",
+  "specs": {
+   "Material": "Aluminium",
+   "Diameter": "27.2 mm",
+   "Condition": "Good"
+  },
+  "image": "https://images.unsplash.com/photo-1722255988565-c787830406e6?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 13,
+  "name": "Nitto Bullhorn Handlebar",
+  "type": "part",
+  "price": 78,
+  "condition": "Like new",
+  "category": "Cockpit",
+  "tag": "New arrival",
+  "description": "Compact bullhorn bar for a low, confident riding position.",
+  "specs": {
+   "Material": "Aluminium",
+   "Width": "400 mm",
+   "Clamp": "31.8 mm",
+   "Condition": "Like new"
+  },
+  "image": "https://images.unsplash.com/photo-1722255988570-c55ebd56baa0?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 14,
+  "name": "MKS Sylvan Track Pedals",
+  "type": "part",
+  "price": 42,
+  "condition": "Excellent",
+  "category": "Drivetrain",
+  "tag": "Essential",
+  "description": "Classic platform pedals with a durable metal body.",
+  "specs": {
+   "Body": "Aluminium",
+   "Axle": "9/16 inch",
+   "Condition": "Excellent"
+  },
+  "image": "https://images.unsplash.com/photo-1684166472907-e17eec7e9475?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 15,
+  "name": "Sugino 75 Track Crankset",
+  "type": "part",
+  "price": 150,
+  "condition": "Excellent",
+  "category": "Drivetrain",
+  "tag": "Staff pick",
+  "description": "A stiff, classic track crankset that gives your build a proper foundation.",
+  "specs": {
+   "Material": "Aluminium",
+   "Crank length": "165 mm",
+   "Chainring": "48T",
+   "Condition": "Excellent"
+  },
+  "image": "https://images.unsplash.com/photo-1722255988697-84d66d926b3c?auto=format&fit=crop&w=1200&q=85"
+ },
+ {
+  "id": 16,
+  "name": "Track Cog 16T + Lockring",
+  "type": "part",
+  "price": 28,
+  "condition": "Like new",
+  "category": "Drivetrain",
+  "tag": "Essential",
+  "description": "Steel cog and lockring for a fixed rear hub. Swap your gearing in minutes.",
+  "specs": {
+   "Material": "Steel",
+   "Teeth": "16T",
+   "Thread": "1/8 inch",
+   "Condition": "Like new"
+  },
+  "image": "https://images.unsplash.com/photo-1525104325683-eb7d21279760?auto=format&fit=crop&w=1200&q=85"
+ }
+]
